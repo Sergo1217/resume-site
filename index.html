@@ -22,7 +22,13 @@
         </p>
       </header>
 
-      <section>
+      <nav class="tabs" role="tablist" aria-label="Разделы резюме">
+        <button type="button" role="tab" aria-selected="true" data-panel="experience">Опыт работы</button>
+        <button type="button" role="tab" data-panel="projects">Проекты</button>
+        <button type="button" role="tab" data-panel="skills">Навыки</button>
+      </nav>
+
+      <section id="experience" class="tab-panel active" role="tabpanel">
         <h2>Опыт работы</h2>
         <article class="job">
           <h3>[Должность] — [Компания 1]</h3>
@@ -41,7 +47,7 @@
         </article>
       </section>
 
-      <section>
+      <section id="projects" class="tab-panel" role="tabpanel" hidden>
         <h2>Проекты</h2>
         <ul class="projects">
           <li>
@@ -55,7 +61,7 @@
         </ul>
       </section>
 
-      <section>
+      <section id="skills" class="tab-panel" role="tabpanel" hidden>
         <h2>Навыки</h2>
         <ul class="skills">
           <li>[Навык 1]</li>
@@ -68,7 +74,7 @@
       <footer class="footer">
         <p>
           Плейсхолдеры в [скобках] — заполнить перед публикацией. Чистый
-          HTML/CSS/JS, без сборщика.
+          HTML/CSS/JS, вкладки без перезагрузки страницы.
           <span id="year"></span>
         </p>
       </footer>

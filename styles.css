@@ -4,6 +4,18 @@
   --border: #ddd;
   --accent: #2563eb;
   --surface: #fafafa;
+  --card: #fff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fg: #e5e7eb;
+    --muted: #9ca3af;
+    --border: #374151;
+    --accent: #60a5fa;
+    --surface: #111827;
+    --card: #1f2937;
+  }
 }
 
 * {
@@ -104,7 +116,7 @@ h2 {
   border-radius: 6px;
   padding: 0.2rem 0.6rem;
   font-size: 0.85rem;
-  background: #fff;
+  background: var(--card);
 }
 
 .tabs {
@@ -115,7 +127,8 @@ h2 {
 
 .tabs [role='tab'] {
   border: 1px solid var(--border);
-  background: #fff;
+  background: var(--card);
+  color: var(--fg);
   border-radius: 6px;
   padding: 0.4rem 0.9rem;
   font: inherit;

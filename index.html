@@ -3,82 +3,22 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Резюме — [Имя Фамилия]</title>
-    <link rel="stylesheet" href="styles.css" />
+    <title>Резюме</title>
+    <link rel="stylesheet" href="styles.css?v=2" />
   </head>
   <body>
     <main class="page">
-      <header class="header">
-        <h1>[Имя Фамилия]</h1>
-        <p class="title">[Должность, напр. Backend-разработчик]</p>
-        <p class="meta">
-          [Город] ·
-          <a href="mailto:[email@example.com]">[email@example.com]</a> ·
-          <a href="https://github.com/[username]">GitHub</a>
-        </p>
-        <p class="summary">
-          [Краткое описание: несколько предложений о специализации, опыте и
-          текущем фокусе. Заполнить позже.]
-        </p>
-      </header>
-
-      <nav class="tabs" role="tablist" aria-label="Разделы резюме">
-        <button type="button" role="tab" aria-selected="true" data-panel="experience">Опыт работы</button>
-        <button type="button" role="tab" data-panel="projects">Проекты</button>
-        <button type="button" role="tab" data-panel="skills">Навыки</button>
-      </nav>
-
-      <section id="experience" class="tab-panel active" role="tabpanel">
-        <h2>Опыт работы</h2>
-        <article class="job">
-          <h3>[Должность] — [Компания 1]</h3>
-          <p class="period">[2022 — н.в.]</p>
-          <ul>
-            <li>[Чем занимались и какой результат — 2–3 пункта.]</li>
-            <li>[Технологии и масштаб.]</li>
-          </ul>
-        </article>
-        <article class="job">
-          <h3>[Должность] — [Компания 2]</h3>
-          <p class="period">[2019 — 2022]</p>
-          <ul>
-            <li>[Чем занимались и какой результат — 2–3 пункта.]</li>
-          </ul>
-        </article>
-      </section>
-
-      <section id="projects" class="tab-panel" role="tabpanel" hidden>
-        <h2>Проекты</h2>
-        <ul class="projects">
-          <li>
-            <a href="https://github.com/[username]/[repo]">[Проект 1]</a>
-            <p>[Что делает проект, один-два предложения.]</p>
-          </li>
-          <li>
-            <a href="https://github.com/[username]/[repo]">[Проект 2]</a>
-            <p>[Что делает проект, один-два предложения.]</p>
-          </li>
-        </ul>
-      </section>
-
-      <section id="skills" class="tab-panel" role="tabpanel" hidden>
-        <h2>Навыки</h2>
-        <ul class="skills">
-          <li>[Навык 1]</li>
-          <li>[Навык 2]</li>
-          <li>[Навык 3]</li>
-          <li>[Навык 4]</li>
-        </ul>
-      </section>
-
+      <header id="header" class="header"></header>
+      <nav id="tabs" class="tabs" role="tablist" aria-label="Разделы резюме"></nav>
+      <div id="panels"></div>
       <footer class="footer">
         <p>
-          Плейсхолдеры в [скобках] — заполнить перед публикацией. Чистый
-          HTML/CSS/JS, вкладки без перезагрузки страницы.
-          <span id="year"></span>
+          Контент — в <code>content.yaml</code>; вкладки рендерятся из него без
+          перезагрузки страницы. <span id="year"></span>
         </p>
       </footer>
     </main>
-    <script src="app.js"></script>
+    <noscript><p class="err">Для просмотра нужен JavaScript: контент загружается из content.yaml.</p></noscript>
+    <script src="app.js?v=2"></script>
   </body>
 </html>

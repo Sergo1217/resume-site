@@ -33,4 +33,3 @@
 ## грабли
 
 - `NodeList.some` не существует — `Array.from(...)` (падало TypeError, роняя инициализацию).
-- Legacy React-файлы (`src/`, `vite.config.js`, `package.json`) — мертвый груз прошлой итерации; не опираться на них.

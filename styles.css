@@ -157,3 +157,6 @@ h2 {
   font-size: 0.8rem;
   color: var(--muted);
 }
+.err {
+  color: #dc2626;
+}
